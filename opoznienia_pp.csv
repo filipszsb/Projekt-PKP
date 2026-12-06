@@ -10535,3 +10535,33 @@ timestamp,pociag,relacja,opoznienie_min
 2026-12-06 07:54,IC 2802/2803 GÓRSKI,Chełm -> Szczecin Główny,234
 2026-12-06 07:54,Os 77639/77638 PKM3,Grodzisk Wielkopolski -> Wągrowiec,233
 2026-12-06 07:54,IC 1815/1814 POBRZEŻE,Łódź Fabryczna -> Kołobrzeg,231
+2026-12-06 09:09,IC 78173/78172 PRZEMYŚLANIN,Poznań Główny -> Ustka,121
+2026-12-06 09:09,IC 3206/3207 SZTYGAR,Kraków Główny -> Lublin Główny,89
+2026-12-06 09:09,R 14201/14200,Łódź Kaliska -> Częstochowa,89
+2026-12-06 09:09,IC 2405/2404 MORCINEK,Kielce Główne -> Katowice,78
+2026-12-06 09:09,IC 3802/3803 CHEŁMOŃSKI 132 SAXONIA,Kraków Główny -> Świnoujście,74
+2026-12-06 09:09,IC 30173 PRZEMYŚLANIN,Kraków Główny -> Przemyśl Główny,73
+2026-12-06 09:09,EC/IC 41002/102/41003 POLONIA,Wien Westbahnhof -> Warszawa Wschodnia,72
+2026-12-06 09:09,IC 4207/4206 SZTYGAR,Katowice -> Kielce Główne,70
+2026-12-06 09:09,IC 1329 REYMONT,Łódź Fabryczna -> Kraków Główny,66
+2026-12-06 09:09,Os 60574,Chocianów -> Legnica,64
+2026-12-06 09:09,IC 3206/3207 SZTYGAR,Kraków Główny -> Lublin Główny,227
+2026-12-06 09:09,IC 6127/6126 LEŚMIAN,Wrocław Główny -> Białystok,211
+2026-12-06 09:09,IC 7201/7200 STRZELECKI,Zielona Góra Główna -> Lublin Główny,209
+2026-12-06 09:09,IC 3806/3807 ZEFIR,Przemyśl Główny -> Ustka,200
+2026-12-06 09:09,R 96335,Gdańsk Główny -> Gdańsk Osowa,198
+2026-12-06 09:09,IC 37150/37151 HALNY,Zakopane -> Poznań Główny,195
+2026-12-06 09:09,EC/EIC 71002/247/71003 BERLIN-WARSZAWA-EXPRESS 247,Berlin Hbf -> Warszawa Wschodnia,189
+2026-12-06 09:09,IC 3206/3207 SZTYGAR,Kraków Główny -> Lublin Główny,163
+2026-12-06 09:09,EC/IC 75000/231/75001 GEDANIA,Berlin Hbf -> Gdynia Główna,159
+2026-12-06 09:09,RJ 1028/41022/41023,Racibórz -> Warszawa Wschodnia,155
+2026-12-06 09:09,EC/EIC 71006/47/71007 BERLIN-WARSZAWA-EXPRESS,Berlin Gesundbrunnen -> Warszawa Wschodnia,331
+2026-12-06 09:09,R 42311/42310,Częstochowa -> Kielce Główne,290
+2026-12-06 09:09,OsP 77105 OSTROVIA,Łęka Opatowska -> Poznań Główny,281
+2026-12-06 09:09,EN/IC 43014/406/416/43015 CARPATIA,Muenchen Hbf -> Przemyśl Główny,263
+2026-12-06 09:09,IC 1628/1629 MICKIEWICZ,Białystok -> Wrocław Główny,255
+2026-12-06 09:09,IC 6521/6520 SŁOWACKI,Wrocław Główny -> Olsztyn Główny,250
+2026-12-06 09:09,IC 8322/8323 SUKIENNICE,Szczecin Główny -> Kraków Główny,246
+2026-12-06 09:09,IC 2802/2803 GÓRSKI,Chełm -> Szczecin Główny,234
+2026-12-06 09:09,Os 77639/77638 PKM3,Grodzisk Wielkopolski -> Wągrowiec,233
+2026-12-06 09:09,IC 1815/1814 POBRZEŻE,Łódź Fabryczna -> Kołobrzeg,231
